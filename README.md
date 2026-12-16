@@ -71,6 +71,11 @@ If you encounter issues with the CAWL buttons not appearing after an update, pur
 
 ## Changelog
 
+**2.5.35 - 2026-12-14**
+* Fixed: Webhook notifications are rejected when the webhook ID or secret key is not configured
+* Fixed: Captured payments are verified through the API before the order is marked as paid
+* Added: Mark compatibility with WooCommerce 11.3.1
+
 **2.5.34 - 2026-11-10**
 * Fixed: Uninstall cleaning for multi-site configuration
 * Added: Mark compatability with WooCommerce 11.2.2

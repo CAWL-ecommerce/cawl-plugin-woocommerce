@@ -4,7 +4,7 @@ Tags: woocommerce, CAWL, payments, ecommerce
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.5.34
+Stable tag: 2.5.35
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,11 @@ Automatic updates should work generally smoothly, but we still recommend you bac
 If you encounter issues with the CAWL buttons not appearing after an update, purge your website cache.
 
 == Changelog ==
+
+= 2.5.35 - 2026-12-14 =
+* Fixed: Webhook notifications are rejected when the webhook ID or secret key is not configured
+* Fixed: Captured payments are verified through the API before the order is marked as paid
+* Added: Mark compatibility with WooCommerce 11.3.1
 
 = 2.5.34 - 2026-11-10 =
 * Fixed: Uninstall cleaning for multi-site configuration
