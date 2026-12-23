@@ -4,7 +4,7 @@ Tags: woocommerce, CAWL, payments, ecommerce
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.5.36
+Stable tag: 2.5.37
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,10 @@ Automatic updates should work generally smoothly, but we still recommend you bac
 If you encounter issues with the CAWL buttons not appearing after an update, purge your website cache.
 
 == Changelog ==
+
+= 2.5.37 - 2026-12-22 =
+* Fixed: Loading overlay no longer stays over the order summary on the classic checkout after the checkout updates
+* Fixed: The card surcharge and order total shown at checkout are updated when the order total changes, for example after a shipping change
 
 = 2.5.36 - 2026-12-21 =
 * Fixed: Orders are marked as paid only after the amount captured at Worldline covers the order total
