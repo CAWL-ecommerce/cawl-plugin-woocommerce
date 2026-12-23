@@ -741,6 +741,8 @@ return array(
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\OrderInitTrait' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/OrderInitTrait.php',
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentCaptureValidator' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentCaptureValidator.php',
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentMismatchValidator' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentMismatchValidator.php',
+    'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentSettlement' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentSettlement.php',
+    'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentSettlementValidator' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentSettlementValidator.php',
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\ThreeDSecureFactory' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Payment/ThreeDSecureFactory.php',
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Refund\\RefundProcessor' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Refund/RefundProcessor.php',
     'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Refund\\RefundValidator' => $baseDir . '/modules/cawl/cawl-payment-gateway/src/Refund/RefundValidator.php',

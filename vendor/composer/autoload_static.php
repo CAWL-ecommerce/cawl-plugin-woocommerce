@@ -1059,6 +1059,8 @@ class ComposerStaticInitbbd4576ab2c4df6ab195f2c7cf228dda
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\OrderInitTrait' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/OrderInitTrait.php',
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentCaptureValidator' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentCaptureValidator.php',
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentMismatchValidator' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentMismatchValidator.php',
+        'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentSettlement' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentSettlement.php',
+        'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\PaymentSettlementValidator' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/PaymentSettlementValidator.php',
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Payment\\ThreeDSecureFactory' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Payment/ThreeDSecureFactory.php',
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Refund\\RefundProcessor' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Refund/RefundProcessor.php',
         'Cawl\\Vendor\\Worldline\\WorldlineForWoocommerce\\WorldlinePaymentGateway\\Refund\\RefundValidator' => __DIR__ . '/../..' . '/modules/cawl/cawl-payment-gateway/src/Refund/RefundValidator.php',
