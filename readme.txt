@@ -4,7 +4,7 @@ Tags: woocommerce, CAWL, payments, ecommerce
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.5.37
+Stable tag: 2.5.38
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,11 @@ Automatic updates should work generally smoothly, but we still recommend you bac
 If you encounter issues with the CAWL buttons not appearing after an update, purge your website cache.
 
 == Changelog ==
+
+= 2.5.38 - 2026-12-24 =
+* Fixed: Webhooks for an abandoned or replaced payment no longer change an order that is already paid
+* Fixed: Webhooks no longer overwrite the transaction ID of an order paid with another payment
+* Added: Order note that warns about a possible double charge when a CAWL payment goes through for an order paid with another payment method
 
 = 2.5.37 - 2026-12-22 =
 * Fixed: Loading overlay no longer stays over the order summary on the classic checkout after the checkout updates
